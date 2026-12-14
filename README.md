@@ -39,6 +39,12 @@ tools/
   og.mjs / og.html         gerador da imagem social og-image.png
 ```
 
+## Deploy (Docker / EasyPanel)
+
+`Dockerfile` multi-stage: `node:22-alpine` gera o `dist/` e `nginx` serve com gzip e cache (assets de build com hash em `/static/` recebem cache imutável; imagens de `public/assets/` ficam em `/assets/` com cache de 30 dias). No EasyPanel, crie um app a partir do repositório usando **Dockerfile** como método de build — a porta exposta é a **80**.
+
+Para sair do modo demonstração do formulário, defina `VITE_APPLICATION_ENDPOINT` como variável de ambiente **de build** antes do deploy (ela é embutida no bundle em tempo de compilação).
+
 ## Direção de arte aplicada
 
 - Hero imersiva: copy à esquerda, escultura de fita com extrusão/reflexo à direita, "Parceira." em escala monumental com brilho sutil, órbitas de baixa opacidade, marcadores conectados, parallax discreto (pointer fino, desligado em reduced-motion).

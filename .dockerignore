@@ -1,0 +1,10 @@
+.git
+node_modules
+dist
+.shots
+.shots*
+.env
+.env.local
+tools
+docs
+PROMPT_DEVIN.md
