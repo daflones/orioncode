@@ -1,0 +1,10 @@
+import puppeteer from 'puppeteer-core';
+const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
+const browser = await puppeteer.launch({ executablePath: CHROME, args: ['--hide-scrollbars', '--force-device-scale-factor=1', '--disable-gpu'] });
+const page = await browser.newPage();
+await page.setViewport({ width: 1200, height: 630, deviceScaleFactor: 1 });
+await page.goto('file:///' + new URL('.', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1') + 'og.html', { waitUntil: 'networkidle0' });
+await new Promise(r => setTimeout(r, 1200));
+await page.screenshot({ path: 'public/assets/brand/og-image.png' });
+await browser.close();
+console.log('og-image.png gerada');

@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin: 0; box-sizing: border-box; }
+  body {
+    width: 1200px; height: 630px; overflow: hidden; position: relative;
+    background:
+      radial-gradient(900px 600px at 78% 40%, #3b3fd030, transparent 62%),
+      url('../public/assets/backgrounds/hero-field.svg') center / cover no-repeat,
+      #0b0d16;
+    font-family: Manrope, Inter, Arial, sans-serif; color: #f5f4ef;
+    display: flex; align-items: center;
+  }
+  .copy { padding-left: 84px; width: 640px; position: relative; z-index: 2; }
+  .logo { width: 240px; margin-bottom: 44px; }
+  .line1 { font-size: 47px; font-weight: 600; letter-spacing: -2px; color: #f5f4ef; line-height: 1.08; }
+  .line2 {
+    font-size: 92px; font-weight: 800; letter-spacing: -6px; line-height: 1;
+    background: linear-gradient(105deg, #e3dfff 2%, #a5a4ff 38%, #6a6bff 68%, #4f5bff 100%);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .sub { margin-top: 30px; font-family: Inter, Arial, sans-serif; font-size: 21px; line-height: 1.55; color: #a8abba; max-width: 520px; }
+  .ribbon { position: absolute; right: -70px; top: 50%; transform: translateY(-50%) rotate(-8deg); width: 640px; opacity: .92; z-index: 1; }
+  .badge {
+    position: absolute; bottom: 44px; left: 84px; font-family: Inter, Arial, sans-serif;
+    font-size: 13px; letter-spacing: 3px; color: #8a8eff; text-transform: uppercase; z-index: 2;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .badge::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: #8a8eff; box-shadow: 0 0 12px #8a8eff; }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@600;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <img class="ribbon" src="../public/assets/backgrounds/ribbon-sculpture.svg" alt="" />
+  <div class="copy">
+    <img class="logo" src="../public/assets/brand/logo-horizontal.svg" alt="Orion Code Tecnologia" />
+    <div class="line1">Sua Software House</div>
+    <div class="line2">Parceira.</div>
+    <div class="sub">Seu conhecimento. Nossa tecnologia. Um negócio construído em parceria.</div>
+  </div>
+  <div class="badge">orioncode.tech</div>
+</body>
+</html>

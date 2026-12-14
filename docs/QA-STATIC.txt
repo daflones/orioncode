@@ -1,0 +1,10 @@
+src/App.jsx: syntax OK
+src/main.jsx: syntax OK
+src/content.js: syntax OK
+vite.config.js: syntax OK
+CSS: syntax OK
+package.json: JSON OK
+21 SVGs: XML OK
+8 concept pairs SVG/PNG: present
+Static literal asset references: present
+Build/browser tests: not run (npm registry DNS unavailable).
